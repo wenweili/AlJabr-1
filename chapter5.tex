@@ -140,7 +140,7 @@
 \end{proposition}
 
 \begin{proposition}\label{prop:1st-homomorphism-ring}
-	设 $\varphi: R \to R'$ 为环同态, 则 $\Ker(\varphi) := \varphi^{-1}(0)$ 是 $R$ 的双边理想, 且诱导同态 $\bar{\varphi}: (R/I) \to \Image(\varphi)$ 是环同构.
+	设 $\varphi: R \to R'$ 为环同态, 则 $\Ker(\varphi) := \varphi^{-1}(0)$ 是 $R$ 的双边理想, 且诱导同态 $\bar{\varphi}: (R/\Ker(\varphi)) \to \Image(\varphi)$ 是环同构.
 \end{proposition}
 
 接着观察到对任意环同态 $\varphi: R_1 \to R_2$, 理想间有相应的原像映射:
@@ -216,7 +216,7 @@
 	有限环 $D$ 若无非零的零因子, 则 $D$ 必为除环. 
 \end{proposition}
 \begin{proof}
-	设 $x \in D$, $x \neq 0$. 由条件可知从 $D$ 到自身的左乘映射 $L_x: r \mapsto xr$ 为单射. 因为 $D$ 有限, $L_x$ 自动是双射, 故存在 $x' \in R$ 使得 $xx'=1$, 即 $x$ 右可逆. 同理, 考虑右乘映射可知 $x$ 左可逆. 因而 $x \in D^\times$.
+	设 $x \in D$, $x \neq 0$. 由条件可知从 $D$ 到自身的左乘映射 $L_x: r \mapsto xr$ 为单射. 因为 $D$ 有限, $L_x$ 自动是双射, 故存在 $x' \in D$ 使得 $xx'=1$, 即 $x$ 右可逆. 同理, 考虑右乘映射可知 $x$ 左可逆. 因而 $x \in D^\times$.
 \end{proof}
 
 \begin{theorem}[Wedderburn 小定理]\label{prop:Wedderburn-little-thm}\index{Wedderburn 小定理}
@@ -413,7 +413,7 @@
 当 $R$ 是整环时, $\text{Frac}(R)$ 无非是对 $S := R \smallsetminus \{0\}$ 的局部化; 此时由引理 \ref{prop:localization-units} 知 $\text{Frac}(R)$ 是域: 事实上 $r \neq 0$ 时 $[r,s]^{-1} = [s,r]$; 称此为 $R$ 的\emph{分式域}. \index{fenshiyu@分式域 (field of fractions)}\index[sym1]{Frac(R)@$\text{Frac}(R)$}
 
 \begin{example}
-	整数环 $\Z$ 的分式域同构于 $\Q$: 将 $[r,s] \in \text{Frac}(R)$ 映至 $r/s$ 即可.
+	整数环 $\Z$ 的分式域同构于 $\Q$: 将 $[r,s] \in \text{Frac}(\Z)$ 映至 $r/s$ 即可.
 \end{example}
 
 下面研究局部化对理想的影响. 给定乘性子集 $S$, $0 \notin S$. 对任意理想 $I \subset R$, 定义
@@ -640,7 +640,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 今将证明环范畴 $\cate{Ring}$ \index[sym1]{Ring@$\cate{Ring}$} 中存在非空的 $\varprojlim$. 下面沿用 \S\ref{sec:limits} 的符号, 考虑函子 $\beta: I^\text{op} \to \cate{Ring}$, 其中 $I$ 是小范畴 (见约定 \ref{con:U-small}). 为了符号方便, 不妨就假定 $I$ 实际是一个小的非空偏序集 $(I, \leq)$, 而 $\beta$ 对应到环族 $\{R_i = \beta(i) \}_{i \in I}$ 及同态族 $\{\varphi_{ij} = \beta(j \to i): R_i \to R_j \}_{i \geq j}$, 后者须满足相容条件
 \[ i \geq j \geq k \implies \varphi_{jk} \varphi_{ij} = \varphi_{ik}: R_i \to R_k. \]
 
-下面构造极限 $\varprojlim \alpha = \varprojlim_{i \in I} R_i$, 其手法与群的情形 \S\ref{sec:group-limit} 是一贯的.
+下面构造极限 $\varprojlim \beta = \varprojlim_{i \in I} R_i$, 其手法与群的情形 \S\ref{sec:group-limit} 是一贯的.
 
 \begin{proposition}
 	定义 $\prod_{i \in I} R_i$ 的子环
@@ -889,7 +889,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 	\end{gather*}
     的完备化; 按 \S\ref{sec:ring-basics} 的定义,
     \[ \lrangle{X_1, \ldots, X_n} = \{f \in R[X_1, \ldots, X_n] : \text{常数项}=0\}. \]
-	另一方面, 假设 $R$ 交换并取 $R\llbracket X\rrbracket$ 的乘性子集
+	另一方面, 假设 $R$ 交换并取 $R\llbracket X_1, \ldots, X_n \rrbracket$ 的乘性子集
 	\[ S := \{\bm{X}^{\bm{a}} : |\bm{a}| \geq 0 \}. \]
 	则 $R\llbracket X_1, \ldots, X_n \rrbracket$ 对 $S$ 的局部化记为 $R(\!(X_1, \ldots, X_n)\!)$, 称作 $R$ 上的 $n$ 元\emph{形式 Laurent 级数环}.
 \end{definition}
@@ -912,7 +912,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 	\end{gather*}
 	可直接验证两边的环结构在同构下相匹配.
 
-	由此亦可看出局部化 $R(\!(X_1, \ldots, X_n)\!)$ 相当于在无穷和 $\sum_{\bm{a}} c_{\bm{a}} \bm{X}^{\bm{a}}$ 中容许在至多有限个项中 $a_1, \ldots, a_n$ 可取负整数值. 这正是复变函数论中亚纯函数在有限阶极点附近的 Laurent 展开式.
+	由此亦可看出局部化 $R(\!(X_1, \ldots, X_n)\!)$ 相当于在无穷和 $\sum_{\bm{a}} c_{\bm{a}} \bm{X}^{\bm{a}}$ 中容许 $a_1, \ldots, a_n$ 取负整数值, 但各个 $a_i$ 有下界. 这正是复变函数论中亚纯函数在有限阶极点附近的 Laurent 展开式.
 \end{remark}
 
 同于多项式情形, 我们称 $f = \sum_{\bm{a}} c_{\bm{a}} \bm{X}^{\bm{a}}$ 中的系数 $c_{\bm{0}} = c_{(0, \ldots, 0)}$ 为 $f$ 的常数项.
@@ -1050,7 +1050,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 	注意到 $\Z[\sqrt{-1}]$ 对共轭运算 $z \mapsto \bar{z}$ 封闭, $N(z)=z\bar{z}$ 是乘法幺半群的同态, 由此不难推得 $\Z[\sqrt{-1}]^\times = N^{-1}(\Z^\times) = \{\pm 1, \pm\sqrt{-1}\}$.
 \end{example}
 
-基于数论的考量, 一个自然的推广是考虑无平方因子的 $D \in \Z_{\neq 0}$, 相应的\emph{二次数域} $\Q(\sqrt{D}) := \Q + \Q\sqrt{D} \subset \CC$ 和包含于其中的某一类整环 $\mathfrak{o}_D$, 并研究其是否具唯一分解性或为主理想环. 合理的选择是取 $\Q(\sqrt{D})$ 中由代数整数构成的子环
+基于数论的考量, 一个自然的推广是考虑无平方因子的 $D \in \Z \smallsetminus \{0, 1\}$, 相应的\emph{二次数域} $\Q(\sqrt{D}) := \Q + \Q\sqrt{D} \subset \CC$ 和包含于其中的某一类整环 $\mathfrak{o}_D$, 并研究其是否具唯一分解性或为主理想环. 合理的选择是取 $\Q(\sqrt{D})$ 中由代数整数构成的子环
 \begin{equation}\label{eqn:quadratic-integer} \mathfrak{o}_D := \begin{cases}
 	\Z \oplus \Z \sqrt{D}, & D \not\equiv 1 \pmod 4 \\
 	\Z \oplus \Z \cdot \frac{1 + \sqrt{D}}{2}, & D \equiv 1 \pmod 4.
@@ -1071,7 +1071,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 	出现的不可约因子分成两种:
 	\begin{compactitem}
 		\item $\mathring{\mathfrak{p}} \neq \mathring{\bar{\mathfrak{p}}}$, 此时 $\bar{a}=a$ 和唯一分解性蕴涵 $n(\mathfrak{p}) = n(\bar{\mathfrak{p}})$;
-		\item $\mathring{\mathfrak{p}} = \mathring{\bar{\mathfrak{p}}}$, 其中 $u \in \Z[\sqrt{-1}]^\times = \{\pm 1, \pm\sqrt{-1}\}$, 直接计算表明精确到 $\Z[\sqrt{-1}]^\times$, 唯二可能是 $\mathfrak{p} \in \Z$ 或 $\mathfrak{p} = 1 \pm \sqrt{-1}$.
+		\item $\mathring{\mathfrak{p}} = \mathring{\bar{\mathfrak{p}}}$, 即 $\bar{\mathfrak{p}} = u \mathfrak{p}$, 其中 $u \in \Z[\sqrt{-1}]^\times = \{\pm 1, \pm\sqrt{-1}\}$, 直接计算表明精确到 $\Z[\sqrt{-1}]^\times$, 唯二可能是 $\mathfrak{p} \in \Z$ 或 $\mathfrak{p} = 1 \pm \sqrt{-1}$.
 	\end{compactitem}
 	对分解的两边取 $N$ 得 $a^2 = \prod_{\mathring{\mathfrak{p}}} N(\mathfrak{p})^{n(\mathfrak{p})}$. 今取 $a=p$ 为素数, 由 $N(\mathfrak{p}) \in \Z_{> 1}$ 知不可约分解中至多只有两个不可约元, 特别地, 对任意 $\mathfrak{q} \in \Z[\sqrt{-1}]$, 等式 $p = \mathfrak{q}\bar{\mathfrak{q}}$ 蕴涵 $\mathfrak{q}$ 不可约. 特例: $2 = N(1 + \sqrt{-1})$ 蕴涵 $1 \pm \sqrt{-1}$ 不可约.
 
@@ -1162,7 +1162,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 \begin{theorem}[Eisenstein 判准]\label{prop:Eisenstein-criterion}\index{Eisenstein 判准}
 	设 $R$ 是唯一分解环, $K := \mathrm{Frac}(R)$ 而 $p$ 是其中的不可约元. 若 $f = \sum_{i=0}^n a_i X^i \in R[X]$ 满足
 	\begin{compactitem}
-		\item 存在指标 $k \leq n$ 使得 $0 \leq i < k \implies p \mid a_i$,
+		\item 存在指标 $1 \leq k \leq n$ 使得 $0 \leq i < k \implies p \mid a_i$,
 		\item $p \nmid a_k$,
 		\item $p^2 \nmid a_0$,
 	\end{compactitem}
@@ -1196,7 +1196,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 \[ m_{\lambda_1, \ldots, \lambda_r} := \sum_{\bm{a}} \bm{X}^{\bm{a}}, \]
 其指标 $\bm{a}$ 取遍 $(\lambda_1, \ldots, \lambda_r, 0, \ldots, 0)$ 的所有不同排列 ($n$ 个分量). 为了得到唯一性, 今后总排定 $\lambda_1, \ldots, \lambda_r$ 的顺序, 记为
 \begin{align*}
-	\lambda & := (\lambda_1 \geq \lambda_2 \geq \cdots \geq \lambda_r), \quad \lambda_i \in \Z, \; 1 \leq \lambda_i \leq n, \\
+	\lambda & := (\lambda_1 \geq \lambda_2 \geq \cdots \geq \lambda_r), \quad \lambda_i \in \Z, \; 1 \leq i \leq r, \\
 	m_\lambda & := m_{\lambda_1, \ldots, \lambda_r}.
 \end{align*}
 称 $r$ 为 $\lambda$ 的长度. 之前讨论表明所有 $f \in \Lambda_n$ 都能表成有限和 $f = \sum_\lambda r_\lambda m_\lambda$, 其中的系数 $r_\lambda$ 是唯一确定的. 如果 $R$ 是域, 这无非是说向量空间 $\Lambda_n$ 有一组基 $(m_\lambda)_\lambda$; 对于一般的 $R$, 相应的概念则是自由 $R$-模 (定义 \ref{def:free-module}), 暂时不必钻研这些术语.
@@ -1219,7 +1219,7 @@ Möbius 反演公式是组合学与数论中的基本工具. 之所以专辟一�
 				\mu_1 + \cdots + \mu_k \leq \lambda_1 + \cdots + \lambda_k,
 			\end{gather}
 		\item[字典序] 记 $\mu \prec \lambda$, 如果存在 $k \geq 1$ 使得
-			\[0 \leq i < k \implies \mu_i = \lambda_i, \quad \mu_k < \lambda_k. \]
+			\[1 \leq i < k \implies \mu_i = \lambda_i, \quad \mu_k < \lambda_k. \]
 	\end{compactdesc}
 	当 $k$ 超过 $\lambda$ (或 $\mu$) 的行数时, 约定 $\lambda_k=0$ (或 $\mu_k=0$).
 \end{definition}

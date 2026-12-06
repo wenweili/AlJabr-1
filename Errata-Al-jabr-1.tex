@@ -77,6 +77,15 @@
 		\Corr $\{(x, f(x))\}$
 		\Thx{感谢杨博能指正}
 		
+		\item[\S 1.2, 定义 1.2.4 之后一句]
+		\Orig 显然全序集皆是滤过的.
+		\Corr 显然非空全序集皆是滤过的.
+		
+		\item[\S 1.3 首段]
+		\Orig 任何由序数构成的类都有极小元.
+		\Corr 任何由序数构成的非空类都有极小元.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
 		\item[定理 1.3.5 证明第二行]
 		\Orig ... 可以在 $S$ 的每个子集里 ... 设 $a_0 := g(S)$ ...
 		\Corr ... 可以在 $S$ 的每个非空子集里 ... 不妨设 $S$ 非空, 命 $a_0 := g(S)$ ...
@@ -97,24 +106,157 @@
 		\Corr 导出 Cantor 定理 $\kappa < 2^\kappa$...
 		\Thx{感谢杨博能指正}
 		
+		\item[例 2.5.6 第一段]
+		\Orig $\phi: \Hom_{\mathcal{C}}(\cdot, \Omega) \rightiso P$
+		\Corr $\phi: \Hom_{\cate{Set}}(\cdot, \Omega) \rightiso P$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[例 2.5.6 之后一段]
+		\Orig (表同调函子)
+		\Corr (表上同调函子)
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
 		\item[命题 2.6.9 的证明第二行]
 		\Orig $= \Hom_{\mathcal{C}_2}(\cdot, GY)$
 		\Corr $= \Hom_{\mathcal{C}_1}(\cdot, GY)$
 		\Thx{感谢王炜乔指正}
 		
+		\item[\S 2.8, 定义 2.8.8 之前的图表]
+		将图表左端 $F\alpha(i)$ 指向 $F \varinjlim \alpha$ 的箭头的标签 $F(\alpha(j) \to \varinjlim \alpha)$ 改为 $F(\alpha(i) \to \varinjlim \alpha)$.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定义 2.8.8 之后一句]
+		\Orig 极限 $\varinjlim (F\alpha)$ (相应地, $\varprojlim \beta$)
+		\Corr 极限 $\varinjlim (F\alpha)$ (相应地, $\varprojlim (F\beta)$)
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[例 2.8.10]
+		\Orig $\cate{Ab}$ 中的余积是交换群的直积
+		\Corr $\cate{Ab}$ 中的余积是交换群的直和
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定理 2.8.12 证明第二段]
+		\Orig 对任意 $j \in \Obj(i)$ 记投影态射为
+		\Corr 对任意 $j \in \Obj(I)$ 记投影态射为
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定理 2.8.12 证明的图表]
+		将右列第二, 三两行中的 $\mathcal{C}_1$ 改为 $\mathcal{C}_2$.
+		将第三, 四两行向右的双头箭头 $\twoheadrightarrow$ 改为普通箭头 $\to$.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定理 2.8.12 证明的图表, 右列的标注]
+		将右列第一行竖直箭头的标注 $\varphi$ 改为 $\varphi^{-1}$, 第三行的 $\varphi^{-1}$ 改为 $\varphi$.
+		
+		\item[引理 3.2.4 证明, ``$L$ 本质满''一项]
+		\Orig 事实上 $(F, m) \simeq L(F(\munit))$
+		\Corr 事实上 $(F, \rho) \simeq L(F(\munit))$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[注记 3.4.3, 合成的定义图表]
+		将第一行两个 $\Hom_{\mathcal{V}}$ 之间的 $\otimes$ 改为 $\times$ (箭头标注中的 $\otimes$ 不改).
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
 		\item[定理 3.4.9 证明]
 		\Orig 定义 $\iota_i: X_1 \to Z$
 		\Corr 定义 $\iota_i: X_i \to Z$
+		
+		\item[第三章习题 4]
+		将``承上, 说明存在唯一的同构''改为``承上, 并将 $\cate{On}_f$ 的态射限制为同构, 说明存在唯一的同构''.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[例 4.1.10]
+		\Orig 所有子群 $H \subset G$ 都形如
+		\Corr 所有子群 $H \subset \Z$ 都形如
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[引理 4.3.2 陈述]
+		\Orig 存在唯一的 $\varphi: M' \to M$ 使得图表
+		\Corr 存在唯一的 $\varphi: M' \to \prod_{i \in I} M_i$ 使得图表
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定义 4.4.1 末两句]
+		将图表中的 $M_1, M_2$ 分别改为 $X, Y$, 并将 $\identity_{M_2}, \identity_{M_1}$ 分别改为 $\identity_Y, \identity_X$.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
 		
 		\item[引理 4.4.12 证明的第一个行内公式]
 		\Orig $\cdots = \{g \in G: gx=y\}$
 		\Corr $\cdots = \{g \in G: gx=y\} \times \{x\}$
 		\Thx{感谢朱林指正}
 		
+		\item[定义 4.8.13 之后一段的末句]
+		将 $\lrangle{w_1, \ldots, w_n}_\text{nor}$ 改为 $\lrangle{w_1, \ldots, w_m}_\text{nor}$.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[\S 4.9, $\mathfrak{S}'_n$ 的定义式]
+		\Orig $\mathfrak{S}'_n := \lrangle{\tilde{\tau}_1, \ldots, \tilde{\tau}_n \big| \cdots}$
+		\Corr $\mathfrak{S}'_n := \lrangle{\tilde{\tau}_1, \ldots, \tilde{\tau}_{n-1} \big| \cdots}$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[例 4.10.12]
+		\Orig $(a_i \in \Z/p^{i+1} \Z)_{i \geq 1}$
+		\Corr $(a_i \in \Z/p^{i+1} \Z)_{i \geq 0}$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[第四章习题 8]
+		将 $\{ a_{ij} \in G \}$ 的下标 $\substack{1 \leq i \leq m \\ 1 \leq j \leq n}$ 改为 $\substack{1 \leq i \leq n \\ 1 \leq j \leq m}$.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[命题 5.1.10 陈述]
+		\Orig $\bar{\varphi}: (R/I) \to \Image(\varphi)$
+		\Corr $\bar{\varphi}: (R/\Ker(\varphi)) \to \Image(\varphi)$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
 		\item[第五章 \S 2 的 (5.2) 之前]
 		\Orig $(-n)r = nr$
 		\Corr $(-n)r = -nr$
 		\Thx{感谢朱林指正}
+		
+		\item[命题 5.2.5 证明]
+		\Orig 故存在 $x' \in R$ 使得 $xx'=1$
+		\Corr 故存在 $x' \in D$ 使得 $xx'=1$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[例 5.3.12]
+		\Orig 将 $[r,s] \in \text{Frac}(R)$ 映至 $r/s$ 即可
+		\Corr 将 $[r,s] \in \text{Frac}(\Z)$ 映至 $r/s$ 即可
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[\S 5.5, 命题 5.5.3 之前一段]
+		\Orig 下面构造极限 $\varprojlim \alpha = \varprojlim_{i \in I} R_i$
+		\Corr 下面构造极限 $\varprojlim \beta = \varprojlim_{i \in I} R_i$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定义 5.6.8]
+		\Orig 取 $R\llbracket X\rrbracket$ 的乘性子集
+		\Corr 取 $R\llbracket X_1, \ldots, X_n \rrbracket$ 的乘性子集
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[注记 5.6.9 末段第一句]
+		将``中容许在至多有限个项中 $a_1, \ldots, a_n$ 可取负整数值''改为``中容许 $a_1, \ldots, a_n$ 取负整数值, 但各个 $a_i$ 有下界''.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[\S 5.7, $\mathfrak{o}_D$ 的定义式之前一段]
+		\Orig 考虑无平方因子的 $D \in \Z_{\neq 0}$
+		\Corr 考虑无平方因子的 $D \in \Z \smallsetminus \{0, 1\}$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定理 5.7.9 证明, 列表第二项]
+		将``$\mathring{\mathfrak{p}} = \mathring{\bar{\mathfrak{p}}}$, 其中''改为``$\mathring{\mathfrak{p}} = \mathring{\bar{\mathfrak{p}}}$, 即 $\bar{\mathfrak{p}} = u \mathfrak{p}$, 其中''.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定理 5.7.17 陈述第一项]
+		\Orig 存在指标 $k \leq n$
+		\Corr 存在指标 $1 \leq k \leq n$
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[\S 5.8, 记号 $\lambda := (\lambda_1 \geq \cdots \geq \lambda_r)$ 的定义式]
+		将 $1 \leq \lambda_i \leq n$ 改为 $1 \leq i \leq r$.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
+		
+		\item[定义 5.8.1, 字典序]
+		将 $0 \leq i < k$ 改为 $1 \leq i < k$.
+		\Thx{感谢  Floris Alderliefste/Claude 指正}
 		
 		\item[第五章习题 11]
 		\Orig $Z(P,1) = \mu(\hat{0},\hat{1}) = \sum_i (-1)^i c_i$
@@ -159,6 +301,10 @@
 		\item[第九章习题 8]
 		\Orig 设 $p$ 为素数
 		\Corr 设 $p$ 为奇素数
+		
+		\item[第九章习题 12]
+		\Orig 为两两互素的无平方因子整数
+		\Corr 为两两互素, 相异且 $\neq 1$ 的无平方因子整数
 		
 		\item[第九章习题 16 的陈述]
 		\Orig $-a_3 X^2$

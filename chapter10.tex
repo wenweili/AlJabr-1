@@ -794,7 +794,7 @@ Archimedes 绝对值的典型例子是 $K=\R, \CC$ 连同标准的绝对值 $|\c
 	\end{compactitem}
 	对之证明 $\left\{ y_i z_j \in L \right\}_{\substack{1 \leq i \leq m \\ 1 \leq j \leq n}}$ 在 $K$ 上线性无关即可. 设有
 	\[ \sum_{i,j} a_{ij} y_i z_j = 0, \quad a_{ij} \in K\; \text{不全为零}. \]
-	命 $A_i := \sum_j a_{ij} z_j$. 兹断言当 $a_{i1}, \ldots, a_{in}$ 不全为零时 $A_i \neq 0$. 取 $1 \leq t \leq n$ 使得 $v(a_{it})$ 尽可能小; 于是 $w\left( a_{it}^{-1} A_i \right) = w\left( \sum_j a_{it}^{-1} a_{ij} z_j \right)$ 必为 $0$, 否则 $\sum_j a_{it}^{-1} a_{ij} z_j \in L^{\circ\circ}$ 将导致 $z_1, \ldots, z_m$ 在 $\kappa(w)$ 中的像 $\kappa(v)$-线性相关. 此论证连带说明了当 $A_i \neq 0$ 时, 取 $t$ 如上则有
+	命 $A_i := \sum_j a_{ij} z_j$. 兹断言当 $a_{i1}, \ldots, a_{in}$ 不全为零时 $A_i \neq 0$. 取 $1 \leq t \leq n$ 使得 $v(a_{it})$ 尽可能小; 于是 $w\left( a_{it}^{-1} A_i \right) = w\left( \sum_j a_{it}^{-1} a_{ij} z_j \right)$ 必为 $0$, 否则 $\sum_j a_{it}^{-1} a_{ij} z_j \in L^{\circ\circ}$ 将导致 $z_1, \ldots, z_n$ 在 $\kappa(w)$ 中的像 $\kappa(v)$-线性相关. 此论证连带说明了当 $A_i \neq 0$ 时, 取 $t$ 如上则有
 	\[ w(A_i) = v(a_{it}) + w\left( \sum_j a_{it}^{-1} a_{ij} z_j \right) = v(a_{it}) \;\in v(K^\times). \]
 	上述讨论表明关系式 $\sum_i A_i y_i = 0$ 中必有非零项. 根据引理 \ref{prop:ultrametric}, 必存在 $i \neq k$ 使得 $A_i y_i$, $A_k y_k$ 皆非零而且其 $w$-赋值相同, 由此导出矛盾如下
 	\[ w(y_i) = w(y_k) + w(A_k) - w(A_i) \equiv w(y_k) \pmod {v(K^\times)}. \]
